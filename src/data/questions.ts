@@ -23,6 +23,7 @@ export const questions: string[] = [
   "collects something unique",
   "has read a book this month",
   "knows sign language",
+  "Delegate to Background Agent",
 ];
 
 export const FREE_SPACE = "FREE SPACE";
